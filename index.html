@@ -414,15 +414,18 @@
                 <!-- Right Image -->
                 <div class="relative reveal" id="heroImage" style="transition-delay: 0.2s;">
                     <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-[#1B6B8F]/15 aspect-[4/3] lg:aspect-[5/4]">
-                        <!-- Placeholder for high-quality clinic image -->
-                        <div class="w-full h-full bg-gradient-to-br from-[#dce8ef] via-[#e8f0f5] to-[#d0dde6] flex items-center justify-center relative">
-                            <div class="text-center z-10">
-                                <i class="fas fa-hospital text-7xl text-[#1B6B8F]/30 mb-4"></i>
-                                <p class="text-[#1B6B8F]/50 font-medium text-sm">Clinique Moderne — Rabat</p>
-                            </div>
-                            <!-- Decorative grid overlay -->
-                            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle, #1B6B8F 1px, transparent 1px); background-size: 20px 20px;"></div>
-                        </div>
+                        <!--
+                            TA SAWIRA: bdel l URL li f src b la photo dyalk.
+                            Wa9ila 3andek l fichier f folder dyal l-site, mathalan "images/clinic-hero.jpg",
+                            mzal ghir dir: src="images/clinic-hero.jpg"
+                        -->
+                        <img
+                            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop"
+                            alt="Clinique Premium Rabat - Intérieur moderne"
+                            class="w-full h-full object-cover"
+                            loading="eager">
+                        <!-- Decorative grid overlay -->
+                        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle, #1B6B8F 1px, transparent 1px); background-size: 20px 20px;"></div>
                         <!-- Floating badge -->
                         <div class="absolute bottom-4 left-4 glass-card rounded-2xl px-4 py-3 shadow-lg flex items-center gap-3">
                             <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
@@ -473,7 +476,7 @@
                 <!-- Service 1: Dermatology -->
                 <div class="card-lift glow-border bg-white rounded-2xl p-6 md:p-8 shadow-lg shadow-gray-100/50 border border-gray-50 cursor-pointer group">
                     <div class="icon-circle bg-gradient-to-br from-[#1B6B8F]/10 to-[#2B9EB3]/10 text-[#1B6B8F] mb-5 group-hover:bg-gradient-to-br group-hover:from-[#1B6B8F] group-hover:to-[#2B9EB3] group-hover:text-white transition-all duration-400">
-                        <i class="fas fa-skin text-xl"></i>
+                        <i class="fas fa-hand-dots text-xl"></i>
                     </div>
                     <h3 class="font-display font-semibold text-lg text-[#2D3748] mb-3">Dermatologie</h3>
                     <p class="text-gray-500 text-sm leading-relaxed mb-4">
